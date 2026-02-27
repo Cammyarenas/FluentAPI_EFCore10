@@ -1,0 +1,29 @@
+﻿@model IEnumerable<FluentAPI_EFCore10.Models.ReporteInscripciones>
+
+@{
+    ViewData["Title"] = "Reporte de Inscripciones";
+}
+
+<h2 class="mb-3">Reporte de Inscripciones</h2>
+
+<table class="table table-bordered table-striped align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Curso</th>
+            <th>Total Inscritos</th>
+            <th>Edad Promedio</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.CursoId</td>
+                <td>@item.Curso</td>
+                <td>@item.TotalInscritos</td>
+                <td>@item.EdadPromedio</td>
+            </tr>
+        }
+    </tbody>
+</table>
